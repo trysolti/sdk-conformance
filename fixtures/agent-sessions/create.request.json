@@ -1,0 +1,6 @@
+{
+  "name": "refactor-auth",
+  "model": "jev/auto",
+  "resources": {"cpu": 4, "memory": "16Gi"},
+  "storage": "workspace-main"
+}

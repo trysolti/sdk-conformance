@@ -1,0 +1,8 @@
+{
+  "run_minutes": 115,
+  "vm_allocated_seconds": 6941,
+  "estimated_cost": 2.3,
+  "actual_cost": 2.42,
+  "instanceClass": "S",
+  "storage_gb_month": 0.23
+}

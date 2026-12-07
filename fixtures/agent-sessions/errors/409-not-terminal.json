@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "session_not_terminal",
+    "message": "Session is not terminal — stop it before deleting"
+  }
+}

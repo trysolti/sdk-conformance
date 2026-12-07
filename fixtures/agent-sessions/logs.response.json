@@ -1,0 +1,8 @@
+{
+  "jobId": "0193c8a0-bbbb-7e3a-9b1c-2d4f6a8b0c1d",
+  "objects": [
+    {"seq": 1, "bytes": 96, "content": "session server booting (image 1.4.0, pi 0.65.1)\n"},
+    {"seq": 2, "bytes": 72, "content": "tunnel registered — session ready\n"}
+  ],
+  "lastSeq": 2
+}

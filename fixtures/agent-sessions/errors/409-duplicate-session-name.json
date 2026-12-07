@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "duplicate_session_name",
+    "message": "A session named 'refactor-auth' already exists in this project"
+  }
+}

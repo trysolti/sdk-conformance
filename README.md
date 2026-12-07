@@ -15,6 +15,10 @@ fixtures/
 ├── connections/  create (flat credentials)/list payloads + responses
 ├── keys/         create/list payloads + responses (clear-text token shown once)
 ├── resources/    discovery endpoint responses (storages/repositories/vm-pools)
+├── agent-sessions/ change 134 REST surface: create/get/list payloads + responses, 202 send/stop
+│                 responses, storage-backed history cursor page, usage/metrics/logs readers,
+│                 and per-case error bodies/ (new {"error":{code,message}} envelope; delete is
+│                 204 no-body — no fixture)
 └── errors/       per-status error bodies (FastAPI detail shapes, incl. 422 list form)
 ```
 

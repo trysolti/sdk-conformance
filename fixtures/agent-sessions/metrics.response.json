@@ -1,0 +1,7 @@
+{
+  "jobId": "0193c8a0-bbbb-7e3a-9b1c-2d4f6a8b0c1d",
+  "points": [
+    {"ts": "2026-11-19T09:05:00Z", "cpuPercent": 8.4, "memBytes": 2147483648},
+    {"ts": "2026-11-19T09:45:00Z", "cpuPercent": 46.2, "memBytes": 6442450944}
+  ]
+}

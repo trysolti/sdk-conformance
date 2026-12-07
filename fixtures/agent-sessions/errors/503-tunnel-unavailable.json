@@ -1,0 +1,6 @@
+{
+  "error": {
+    "code": "session_tunnel_unavailable",
+    "message": "The session tunnel is momentarily down — retry shortly (bounded in-memory buffering, Retry-After)"
+  }
+}
